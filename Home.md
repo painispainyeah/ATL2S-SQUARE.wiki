@@ -23,11 +23,12 @@ SQUARE does **not** use HYPER's UEFI bootloader, GOP framebuffer, x86-64 kernel,
 
 ## Start here
 
-1. Read [Build and Boot](Build-and-Boot).
-2. Read [Bootloader and Kernel](Bootloader-and-Kernel) for the boot contract.
-3. Read [Shell and Commands](Shell-and-Commands) for the interactive environment.
-4. Read [Ring 3 and A2EX](Ring-3-and-A2EX) before building applications.
-5. Read [Storage and A2FS](Storage-and-A2FS) before modifying disk images.
+1. [Build and Boot](Build-and-Boot).
+2. [Bootloader and Kernel](Bootloader-and-Kernel)
+3. [Shell and Commands](Shell-and-Commands)
+4. [Ring 3 and A2EX](Ring-3-and-A2EX)
+5. [Storage and A2FS](Storage-and-A2FS)
+6. [Known Limitations](Known Limitations)
 
 ## ATL2S editions
 
