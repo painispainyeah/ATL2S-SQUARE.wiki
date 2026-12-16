@@ -28,7 +28,7 @@ SQUARE does **not** use HYPER's UEFI bootloader, GOP framebuffer, x86-64 kernel,
 3. [Shell and Commands](Shell-and-Commands)
 4. [Ring 3 and A2EX](Ring-3-and-A2EX)
 5. [Storage and A2FS](Storage-and-A2FS)
-6. [Known Limitations](Known Limitations)
+6. [Known Limitations](Known-Limitations)
 
 ## ATL2S editions
 
